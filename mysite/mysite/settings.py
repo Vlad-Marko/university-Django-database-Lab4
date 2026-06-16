@@ -122,7 +122,7 @@ WSGI_APPLICATION = 'mysite.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'postgres',      
+        'NAME': 'django_lab_4',      
         'USER': 'postgres',           
         'PASSWORD': 'POSTGRES',     
         'HOST': '127.0.0.1',          
